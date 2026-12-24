@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>路宇同 Sarah 个人作品集 2027</title>
+<meta name="claude:search" content="互动式个人作品集网站：点击文件夹封面打开，从目录进入关于我、专项技能、摄影作品等板块，用右侧页签切换案例。莫兰迪蓝灰配色的文件夹、长尾夹与拍立得风格，带背景音乐。Interactive marketing portfolio with folder, tabs, polaroids and music.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="view"><div id="sizer"><div id="stage"></div></div></main>
+<p id="hint">点击文件夹打开</p>
+<nav id="bar" aria-label="作品集导航">
+  <button id="home" type="button">目录</button>
+  <button id="prev" type="button" aria-label="上一页">←</button>
+  <span id="cases"></span>
+  <button id="next" type="button" aria-label="下一页">→</button>
+  <button id="big" type="button">放大</button>
+  <span id="music">
+    <button id="play" type="button" aria-label="播放背景音乐" aria-pressed="false"><i class="disc"></i><i class="eq"><b></b><b></b><b></b></i></button>
+    <a href="https://freemusicarchive.org/music/Karissa_Hobbs/Age_of_Flowers/09_Lets_Go_Fishin" target="_blank" rel="noopener">Let’s Go Fishin’ · Karissa Hobbs</a><a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>
+  </span>
+</nav>
+<div id="light" hidden><button type="button" aria-label="关闭">×</button><div></div></div>
+<p id="toast" role="status"></p>
+<audio id="bgm" src="audio/bgm.mp3" loop preload="none"></audio>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
